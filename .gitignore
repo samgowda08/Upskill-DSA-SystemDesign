@@ -1,0 +1,3 @@
+# Local tooling for the Claude desktop app
+.claude/
+node_modules/
